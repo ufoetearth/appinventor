@@ -10,5 +10,10 @@
     "title": "第 2 週：小畫家＋彈跳球（範例）",
     "file": "projects/week2-paint.aia",
     "desc": "練習畫布、球的移動與碰撞"
+  },
+  {
+    "id": "week3-project",
+    "title": "第 3 週：專題",
+    "file": "projects/week3-project.aia"
   }
 ]
